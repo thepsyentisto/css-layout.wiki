@@ -4,7 +4,7 @@
 
 ```html
 <article class="container">
-  <div class="child"></div>
+  <div>🐷</div>
 </article>
 ```
 

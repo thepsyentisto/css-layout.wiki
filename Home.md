@@ -3,9 +3,9 @@
 ## How to Center Anything with CSS
 
 ```html
-<div class="container">
+<article class="container">
   <div class="child"></div>
-</div>
+</article>
 ```
 
 
